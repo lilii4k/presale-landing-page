@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PreSale - AI-Assisted Resale Helper</title>
+  <meta name="description" content="List faster. Sell smarter. Track everything. AI-powered resale assistant for Vinted, Depop & eBay.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <svg class="logo-icon" viewBox="0 0 32 32" width="28" height="28" fill="none">
+          <rect width="32" height="32" rx="8" fill="#6B4E8D"/>
+          <path d="M10 22V14l6-4 6 4v8" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14 22v-5h4v5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        PreSale
+      </a>
+      <nav class="nav">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#screenshots">Screenshots</a>
+      </nav>
+      <a href="#waitlist" class="btn btn-sm">Join Waitlist</a>
+      <button class="mobile-menu-btn" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav">
+    <a href="#features">Features</a>
+    <a href="#how-it-works">How It Works</a>
+    <a href="#screenshots">Screenshots</a>
+    <a href="#waitlist" class="btn btn-full">Join Waitlist</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="badge">Coming Soon to iOS</div>
+        <h1>List faster.<br>Sell smarter.<br>Track everything.</h1>
+        <p class="hero-sub">AI-powered resale assistant for Vinted, Depop &amp; eBay. Type a brief description, get a full listing in seconds&mdash;then track your sales and profit in one place.</p>
+        <form class="waitlist-form" id="hero-form">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit" class="btn">Join Waitlist</button>
+        </form>
+        <p class="form-note">Be first to know when PreSale launches. No spam, ever.</p>
+      </div>
+      <div class="hero-phone">
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <img src="img/dashboard.png" alt="PreSale Dashboard showing goals, profit tracking, and recent sales">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section class="problem">
+    <div class="container">
+      <div class="problem-grid">
+        <div class="problem-card">
+          <div class="problem-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#6B4E8D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <h3>Writing descriptions is tedious</h3>
+          <p>Every item needs a title, description, category, and price. It takes forever.</p>
+        </div>
+        <div class="problem-card">
+          <div class="problem-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#6B4E8D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </div>
+          <h3>Pricing is guesswork</h3>
+          <p>What should you charge for a used jacket? Most people just guess and hope.</p>
+        </div>
+        <div class="problem-card">
+          <div class="problem-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#6B4E8D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+          </div>
+          <h3>Tracking profit means spreadsheets</h3>
+          <p>Across Vinted, Depop, and eBay&mdash;there's no single place to see how you're doing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <h2>Everything you need to sell faster</h2>
+        <p>PreSale handles the boring parts so you can focus on selling.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#6B4E8D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h3>AI-Powered Listings</h3>
+          <p>Type "blue h&amp;m tshirt" and get a suggested price, category, and a full copy-paste description&mdash;generated by a model trained on 10,000+ real listings.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#6B4E8D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>
+          </div>
+          <h3>Dashboard &amp; Profit Tracking</h3>
+          <p>See your total profit, weekly and monthly earnings, items listed vs sold, and recent activity&mdash;all in one glance.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#6B4E8D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3>Goals &amp; Progress</h3>
+          <p>Set a money target or an items-sold goal. Watch your progress bars fill up as you sell&mdash;the motivation loop that keeps you going.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#6B4E8D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          </div>
+          <h3>Two Modes</h3>
+          <p>Decluttering your wardrobe? Or reselling for profit? PreSale adapts&mdash;tracking cost prices and margins for resellers, keeping it simple for everyone else.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <h2>How it works</h2>
+        <p>From description to listing in three steps.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-phone">
+            <div class="phone-mockup phone-sm">
+              <div class="phone-notch"></div>
+              <img src="img/add-item-empty.png" alt="Empty Add Item screen with text input">
+            </div>
+          </div>
+          <h3>Describe your item</h3>
+          <p>Type a brief description like "red Nike hoodie size L". That's all you need.</p>
+        </div>
+        <div class="step-arrow">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#6B4E8D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-phone">
+            <div class="phone-mockup phone-sm">
+              <div class="phone-notch"></div>
+              <img src="img/add-item-filled.png" alt="Add Item screen with AI-generated price, category and description">
+            </div>
+          </div>
+          <h3>AI fills in the rest</h3>
+          <p>Get a suggested price, auto-selected category, and a ready-to-paste listing description.</p>
+        </div>
+        <div class="step-arrow">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#6B4E8D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-phone">
+            <div class="phone-mockup phone-sm">
+              <div class="phone-notch"></div>
+              <img src="img/items-list.png" alt="Items list showing listed items with prices and profit">
+            </div>
+          </div>
+          <h3>List &amp; track your sales</h3>
+          <p>Post on Vinted, Depop, or eBay. Track every item from listing to sale, and watch your profit grow.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots -->
+  <section class="screenshots" id="screenshots">
+    <div class="container">
+      <div class="section-header">
+        <h2>Designed to be fast</h2>
+        <p>A clean, intuitive interface built for speed&mdash;because listing should take seconds, not minutes.</p>
+      </div>
+      <div class="screenshot-gallery">
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <img src="img/onboarding.png" alt="Onboarding screen - choose Declutter or Resell for Profit">
+        </div>
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <img src="img/add-item-empty.png" alt="Add Item - minimal input to get started">
+        </div>
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <img src="img/add-item-description.png" alt="AI-generated description ready to copy-paste">
+        </div>
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <img src="img/dashboard.png" alt="Dashboard with profit tracking and goals">
+        </div>
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <img src="img/items-list.png" alt="Items list with listed items and profit">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="cta" id="waitlist">
+    <div class="container">
+      <div class="cta-inner">
+        <h2>Be the first to try PreSale</h2>
+        <p>Join the waitlist and get early access when we launch on iOS.</p>
+        <form class="waitlist-form" id="cta-form">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit" class="btn">Join Waitlist</button>
+        </form>
+        <p class="form-note">No spam. Unsubscribe anytime.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <svg class="logo-icon" viewBox="0 0 32 32" width="24" height="24" fill="none">
+          <rect width="32" height="32" rx="8" fill="#6B4E8D"/>
+          <path d="M10 22V14l6-4 6 4v8" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14 22v-5h4v5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        PreSale
+      </div>
+      <p class="footer-text">&copy; 2026 PreSale. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
